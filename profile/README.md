@@ -10,16 +10,17 @@
 
 <p align="center">
   <a href="https://thealtstack.com">🌐 Explore Directory</a> &nbsp;·&nbsp;
-  <a href="https://thealtstack.com/self-hosted">� Self-Hosted Guides</a> &nbsp;·&nbsp;
+  <a href="https://thealtstack.com/self-hosted">🐳 Self-Hosted Guides</a> &nbsp;·&nbsp;
   <a href="https://thealtstack.com/stacks">📦 Browse Stacks</a> &nbsp;·&nbsp;
   <a href="https://thealtstack.com/ai">🤖 AI Models</a> &nbsp;·&nbsp;
   <a href="https://docs.thealtstack.com">📖 Docs</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-459+-green?style=flat-square" alt="Tools" />
-  <img src="https://img.shields.io/badge/categories-28-orange?style=flat-square" alt="Categories" />
-  <img src="https://img.shields.io/badge/self--host%20guides-66+-blueviolet?style=flat-square" alt="Guides" />
+  <img src="https://img.shields.io/badge/tools-170-green?style=flat-square" alt="Tools" />
+  <img src="https://img.shields.io/badge/open--source-120-brightgreen?style=flat-square" alt="Open Source" />
+  <img src="https://img.shields.io/badge/categories-33-orange?style=flat-square" alt="Categories" />
+  <img src="https://img.shields.io/badge/docker%20configs-153-blueviolet?style=flat-square" alt="Docker Configs" />
   <img src="https://img.shields.io/badge/license-Apache%202.0%20%2B%20CC%20BY%204.0-blue?style=flat-square" alt="License" />
 </p>
 
@@ -27,7 +28,7 @@
 
 ### 🔍 The Directory
 
-Browse **459+ tools** across 28 categories. Every listing includes real pricing info, pros/cons, open-source status, and links to alternatives.
+Browse **170 verified tools** (**120 open-source alternatives** + 50 proprietary benchmarks) across 33 categories. Every listing includes real pricing info, pros/cons, open-source status, and links to alternatives.
 
 <p align="center">
   <a href="https://thealtstack.com">
@@ -55,13 +56,13 @@ Includes guides for Supabase, Plausible, Gitea, Rocket.Chat, n8n, Uptime Kuma, a
 
 | Feature | Description |
 |---|---|
-| **📊 Tool Directory** | 459+ tools across 28 categories with detailed metadata |
-| **⚖️ Comparisons** | Side-by-side feature comparison between any two tools |
-| **🐳 Self-Hosted Guides** | 66+ production-ready Docker Compose deployments |
+| **📊 Tool Directory** | 170 verified tools (120 open-source) across 33 categories with detailed metadata |
+| **⚖️ Comparisons** | 49 head-to-head feature comparisons between SaaS and open-source tools |
+| **🐳 Self-Hosted Guides** | 153 production-ready Docker Compose deployments (100 catalog-linked) |
 | **📦 Stack Builder** | Build and export full self-hosted tech stacks |
 | **💰 Savings Calculator** | See how much you'd save switching to open source |
 | **🤖 AI Models** | Open-source AI model directory with specs and runners |
-| **� Command Search** | Fast fuzzy search across the entire directory |
+| **⌘ Command Search** | Fast fuzzy search across the entire directory |
 | **📖 Documentation** | Concept guides on servers, monitoring, backups, security |
 | **📥 Community Submissions** | Submit tools directly through the site or GitHub |
 
@@ -106,7 +107,8 @@ Our dataset and documentation are fully open source. The community makes this pr
 
 | Repo | Description |
 |---|---|
-| [**altstack-data**](https://github.com/altstackHQ/altstack-data) | The core dataset (459+ tools), deployment guides, and documentation |
+| [**altstack-data**](https://github.com/altstackHQ/altstack-data) | The core dataset (170 tools, 153 Docker Compose configs), deployment guides, and documentation |
+| [**thealtstack**](https://github.com/aa-humaaan/thealtstack) | The Next.js 15 web app, comparison engine, and Sentinel automation powering [thealtstack.com](https://thealtstack.com) |
 
 ---
 
